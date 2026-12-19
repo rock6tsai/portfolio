@@ -19,10 +19,10 @@ Unity
 即时策略
 游戏原型研发
 
-<img src="Pictures/TempusCross1.jpg" width="1920" height="864">
-<img src="Pictures/TempusCross2.jpg" width="1920" height="864">
-<img src="Pictures/TempusCross3.jpg" width="1920" height="864">
-[TempusCross Video]]("Pictures/TempusCross(FreeMove).mp4")
+<img src="Pictures/TempusCross1.png">
+<img src="Pictures/TempusCross2.png">
+<img src="Pictures/TempusCross3.png">
+[TempusCross Video]]("[Pictures/TempusCross(FreeMove).mp4](https://youtu.be/jFbOxxVvOpE)")
 
 # ShumpUp
 [Android Demo APK](Unity/ShumpUp.apk)
@@ -103,6 +103,7 @@ Unity
 
 # 天使之約
 [相關資訊網頁](https://www.ithome.com.tw/node/9613)
+[相關資訊網頁](https://chiuinan.github.io/game/game/intro/ch/c33/dwangel.htm)
 
 ![Image of Date with An Angel](https://cf.shopee.tw/file/83f77ba74dc54e3f54db606ffb89deb9)
 
